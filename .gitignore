@@ -1,0 +1,7 @@
+unity-validator/Library/
+unity-validator/Temp/
+unity-validator/Logs/
+unity-validator/Obj/
+unity-validator/UserSettings/
+*.log
+unity_validation_report.json

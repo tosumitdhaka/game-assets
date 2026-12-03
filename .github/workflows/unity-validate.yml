@@ -1,0 +1,72 @@
+name: TTE Unity Asset Validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/**'
+      - 'unity-validator/**'
+      - 'Data/AssetLicenses/**'
+      - 'ci/**'
+      - '.github/workflows/unity-validate.yml'
+
+jobs:
+  validate-assets:
+    runs-on: [self-hosted, linux, gcloud]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Run asset licence lint
+        run: python3 ci/asset_licence_lint.py
+
+      - name: Locate Unity Editor 6000.6
+        id: find-unity
+        run: |
+          UNITY_BIN=""
+          for candidate in \
+            "${UNITY_PATH:-}" \
+            "${UNITY_EDITOR:-}" \
+            $(ls -d /opt/unity*/Editor/Unity /opt/Unity*/Editor/Unity "$HOME"/Unity/Hub/Editor/6000.6.*/Editor/Unity /usr/bin/unity-editor 2>/dev/null || true); do
+            if [ -n "$candidate" ] && [ -x "$candidate" ]; then
+              UNITY_BIN="$candidate"
+              break
+            fi
+          done
+          if [ -z "$UNITY_BIN" ]; then
+            echo "ERROR: Could not locate Unity Editor binary on runner."
+            exit 1
+          fi
+          echo "unity_bin=$UNITY_BIN" >> "$GITHUB_OUTPUT"
+          echo "Found Unity at: $UNITY_BIN"
+
+      - name: Stage packages into unity-validator
+        run: |
+          rm -rf unity-validator/Assets/Content/Staged
+          mkdir -p unity-validator/Assets/Content/Staged
+          if [ -d packages ] && [ "$(ls -A packages)" ]; then
+            cp -r packages/* unity-validator/Assets/Content/Staged/
+          fi
+
+      - name: Run Unity headless validation
+        run: |
+          UNITY_BIN="${{ steps.find-unity.outputs.unity_bin }}"
+          CMD=("$UNITY_BIN" -batchmode -nographics -quit -projectPath "$(pwd)/unity-validator" -executeMethod TteAssetValidator.RunAll -logFile "$(pwd)/unity_validate.log")
+          if command -v xvfb-run >/dev/null 2>&1; then
+            xvfb-run -a "${CMD[@]}"
+          else
+            "${CMD[@]}"
+          fi
+          cat unity_validation_report.json || true
+
+      - name: Upload validation artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-validation-report
+          path: |
+            unity_validation_report.json
+            unity_validate.log

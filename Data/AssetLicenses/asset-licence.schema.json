@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TTE asset licence register file",
+  "description": "One file of Data/AssetLicenses/*.json. Checked by ci/asset_licence_lint.py (delivery plan 7.2; B11 Part 2). 'asset' is an exact repo-relative path or a folder prefix ending in '/'. The lint checks git-tracked art, audio, animation, video and font files under Assets/ (not Assets/Tests/ or any /Editor/ folder) and fails when no record matches one. A record that matches no tracked file is a warning. Use '*.schema.json' for schemas only: the lint skips those names.",
+  "type": "object",
+  "required": ["licenseVersion", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "licenseVersion": { "const": 1 },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["asset", "source", "license", "attributionRequired", "commercialUseOk", "aiToolUsed", "date"],
+        "additionalProperties": false,
+        "properties": {
+          "asset": { "type": "string", "pattern": "^Assets/[^\\\\]*$", "description": "Exact path, or a folder prefix ending in '/' (Assets/Art/Tank/ does not match Assets/Art/Tanks2/)." },
+          "source": { "type": "string", "minLength": 1, "description": "Publisher or origin, for example 'Kenney', 'Unity Asset Store: <pack>', 'original'." },
+          "license": { "type": "string", "minLength": 1, "description": "Licence name or quoted terms, as read on the licence page on the date below." },
+          "attributionRequired": { "type": "boolean" },
+          "attribution": { "type": "string", "description": "Credit text for the credits list. Required when attributionRequired is true." },
+          "commercialUseOk": { "type": "boolean", "description": "Whether the licence allows use in a shipped commercial game." },
+          "aiToolUsed": { "type": "string", "minLength": 1, "description": "'none', or the tool name and the terms checked (storefront AI disclosure)." },
+          "url": { "type": "string", "description": "Optional link to the asset and its licence page." },
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the licence was checked." }
+        }
+      }
+    }
+  }
+}
