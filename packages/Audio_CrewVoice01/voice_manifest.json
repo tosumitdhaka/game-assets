@@ -1,0 +1,1082 @@
+[
+  {
+    "file": "Radio/VO_TankCmdr_SelectReady_Calm_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Armor two, listening.",
+    "durationSec": 1.412
+  },
+  {
+    "file": "Radio/VO_TankCmdr_SelectReady_Calm_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Tank commander ready, send traffic.",
+    "durationSec": 1.976
+  },
+  {
+    "file": "Radio/VO_TankCmdr_SelectReady_Calm_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Main gun up, awaiting orders.",
+    "durationSec": 2.061
+  },
+  {
+    "file": "Radio/VO_TankCmdr_MoveOrder_Calm_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Moving out.",
+    "durationSec": 0.57
+  },
+  {
+    "file": "Radio/VO_TankCmdr_MoveOrder_Calm_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Driver, advance to mark.",
+    "durationSec": 1.448
+  },
+  {
+    "file": "Radio/VO_TankCmdr_MoveOrder_Calm_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Rolling forward on axis.",
+    "durationSec": 1.344
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ReverseOrder_Calm_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Calm",
+    "subtitleText": "Driver, reverse\u2014keep front armor on threat.",
+    "durationSec": 2.72
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ReverseOrder_Calm_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Calm",
+    "subtitleText": "Backing into defilade.",
+    "durationSec": 1.089
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ReverseOrder_Calm_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Calm",
+    "subtitleText": "Reversing to hull-down position.",
+    "durationSec": 1.591
+  },
+  {
+    "file": "Radio/VO_TankCmdr_AttackTarget_Calm_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Gunner, armor\u2014load sabot, engage!",
+    "durationSec": 2.907
+  },
+  {
+    "file": "Radio/VO_TankCmdr_AttackTarget_Calm_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Target acquired, opening fire.",
+    "durationSec": 2.11
+  },
+  {
+    "file": "Radio/VO_TankCmdr_AttackTarget_Calm_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "On the way, engaging hostile armor.",
+    "durationSec": 2.113
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ContactSpotted_Calm_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Contact\u2014hostile armor, bearing front!",
+    "durationSec": 2.135
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ContactSpotted_Calm_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Spotted enemy vehicle on the ridge.",
+    "durationSec": 1.712
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ContactSpotted_Calm_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Armor contact, twelve o'clock.",
+    "durationSec": 1.722
+  },
+  {
+    "file": "Radio/VO_TankCmdr_TargetDestroyed_Calm_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Target destroyed\u2014cease fire.",
+    "durationSec": 2.263
+  },
+  {
+    "file": "Radio/VO_TankCmdr_TargetDestroyed_Calm_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Good hit, enemy vehicle burning.",
+    "durationSec": 1.901
+  },
+  {
+    "file": "Radio/VO_TankCmdr_TargetDestroyed_Calm_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Kill confirmed, scanning next sector.",
+    "durationSec": 2.091
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_SelectReady_Calm_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Recon one, standing by.",
+    "durationSec": 1.523
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_SelectReady_Calm_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Mech unit ready, send it.",
+    "durationSec": 1.339
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_SelectReady_Calm_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Copy, listening on net.",
+    "durationSec": 1.166
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_MoveOrder_Calm_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Moving to waypoint.",
+    "durationSec": 0.966
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_MoveOrder_Calm_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Driver, push up along the treeline.",
+    "durationSec": 1.891
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_MoveOrder_Calm_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Advancing to next bound.",
+    "durationSec": 1.348
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ReverseOrder_Calm_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Calm",
+    "subtitleText": "Pulling back to cover.",
+    "durationSec": 0.894
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ReverseOrder_Calm_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Calm",
+    "subtitleText": "Driver, back out\u2014keep bow to threat.",
+    "durationSec": 1.857
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ReverseOrder_Calm_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Calm",
+    "subtitleText": "Reversing behind the berm.",
+    "durationSec": 1.686
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_AttackTarget_Calm_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Autocannon hot, engaging target.",
+    "durationSec": 1.692
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_AttackTarget_Calm_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Thirty millimeter up, firing.",
+    "durationSec": 1.602
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_AttackTarget_Calm_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Suppressing hostile position.",
+    "durationSec": 1.337
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_EmbarkDismount_Calm_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "EmbarkDismount",
+    "stress": "Calm",
+    "subtitleText": "Infantry dismounting\u2014ramp down!",
+    "durationSec": 1.787
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_EmbarkDismount_Calm_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "EmbarkDismount",
+    "stress": "Calm",
+    "subtitleText": "Mounting up, move!",
+    "durationSec": 1.072
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_EmbarkDismount_Calm_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "EmbarkDismount",
+    "stress": "Calm",
+    "subtitleText": "Squad aboard, ramp coming up.",
+    "durationSec": 1.535
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ContactSpotted_Calm_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Contact\u2014enemy infantry in cover!",
+    "durationSec": 1.866
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ContactSpotted_Calm_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Spotted hostile recon ahead.",
+    "durationSec": 1.692
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ContactSpotted_Calm_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Visual on enemy armor, marking map.",
+    "durationSec": 1.848
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_TargetDestroyed_Calm_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Target neutralized.",
+    "durationSec": 1.153
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_TargetDestroyed_Calm_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Hostile vehicle knocked out.",
+    "durationSec": 1.193
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_TargetDestroyed_Calm_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Good effect on target, cease fire.",
+    "durationSec": 1.824
+  },
+  {
+    "file": "Radio/VO_SquadLead_SelectReady_Calm_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Section ready, send it.",
+    "durationSec": 1.355
+  },
+  {
+    "file": "Radio/VO_SquadLead_SelectReady_Calm_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Infantry lead, go ahead.",
+    "durationSec": 1.139
+  },
+  {
+    "file": "Radio/VO_SquadLead_SelectReady_Calm_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "SelectReady",
+    "stress": "Calm",
+    "subtitleText": "Rifle squad standing by.",
+    "durationSec": 1.534
+  },
+  {
+    "file": "Radio/VO_SquadLead_MoveOrder_Calm_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Moving out, keep spacing.",
+    "durationSec": 1.783
+  },
+  {
+    "file": "Radio/VO_SquadLead_MoveOrder_Calm_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Advancing to objective.",
+    "durationSec": 1.197
+  },
+  {
+    "file": "Radio/VO_SquadLead_MoveOrder_Calm_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "MoveOrder",
+    "stress": "Calm",
+    "subtitleText": "Squad shifting to new position.",
+    "durationSec": 1.605
+  },
+  {
+    "file": "Radio/VO_SquadLead_AttackTarget_Calm_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Engaging hostile infantry.",
+    "durationSec": 1.403
+  },
+  {
+    "file": "Radio/VO_SquadLead_AttackTarget_Calm_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Opening fire on marked target.",
+    "durationSec": 1.575
+  },
+  {
+    "file": "Radio/VO_SquadLead_AttackTarget_Calm_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "AttackTarget",
+    "stress": "Calm",
+    "subtitleText": "Putting rounds downrange.",
+    "durationSec": 1.368
+  },
+  {
+    "file": "Radio/VO_SquadLead_GarrisonEnter_Calm_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "GarrisonEnter",
+    "stress": "Calm",
+    "subtitleText": "Occupying the structure\u2014taking windows!",
+    "durationSec": 2.022
+  },
+  {
+    "file": "Radio/VO_SquadLead_GarrisonEnter_Calm_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "GarrisonEnter",
+    "stress": "Calm",
+    "subtitleText": "Moving inside, clearing firing ports!",
+    "durationSec": 2.114
+  },
+  {
+    "file": "Radio/VO_SquadLead_GarrisonEnter_Calm_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "GarrisonEnter",
+    "stress": "Calm",
+    "subtitleText": "Securing the compound building.",
+    "durationSec": 1.411
+  },
+  {
+    "file": "Radio/VO_SquadLead_EmbarkDismount_Calm_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "EmbarkDismount",
+    "stress": "Calm",
+    "subtitleText": "Dismounting now, fan out!",
+    "durationSec": 1.376
+  },
+  {
+    "file": "Radio/VO_SquadLead_EmbarkDismount_Calm_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "EmbarkDismount",
+    "stress": "Calm",
+    "subtitleText": "Boarding transport, double time!",
+    "durationSec": 1.337
+  },
+  {
+    "file": "Radio/VO_SquadLead_EmbarkDismount_Calm_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "EmbarkDismount",
+    "stress": "Calm",
+    "subtitleText": "All personnel aboard, roll out.",
+    "durationSec": 1.693
+  },
+  {
+    "file": "Radio/VO_SquadLead_ContactSpotted_Calm_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Enemy infantry spotted in cover!",
+    "durationSec": 1.62
+  },
+  {
+    "file": "Radio/VO_SquadLead_ContactSpotted_Calm_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Contact front, hostile squad moving.",
+    "durationSec": 1.934
+  },
+  {
+    "file": "Radio/VO_SquadLead_ContactSpotted_Calm_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "ContactSpotted",
+    "stress": "Calm",
+    "subtitleText": "Visual on enemy fighters ahead.",
+    "durationSec": 1.566
+  },
+  {
+    "file": "Radio/VO_SquadLead_TargetDestroyed_Calm_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Hostile element neutralized.",
+    "durationSec": 1.389
+  },
+  {
+    "file": "Radio/VO_SquadLead_TargetDestroyed_Calm_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Target down, area clear.",
+    "durationSec": 1.539
+  },
+  {
+    "file": "Radio/VO_SquadLead_TargetDestroyed_Calm_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "TargetDestroyed",
+    "stress": "Calm",
+    "subtitleText": "Enemy squad eliminated.",
+    "durationSec": 1.179
+  },
+  {
+    "file": "Radio/VO_FireSupportNet_ArtilleryInbound_Calm_01.ogg",
+    "role": "FireSupportNet",
+    "eventKey": "ArtilleryInbound",
+    "stress": "Calm",
+    "subtitleText": "Fire mission received\u2014battery firing, splash in five seconds.",
+    "durationSec": 4.813
+  },
+  {
+    "file": "Radio/VO_FireSupportNet_ArtilleryInbound_Calm_02.ogg",
+    "role": "FireSupportNet",
+    "eventKey": "ArtilleryInbound",
+    "stress": "Calm",
+    "subtitleText": "Shot over, 155 mm inbound, splash five.",
+    "durationSec": 5.048
+  },
+  {
+    "file": "Radio/VO_FireSupportNet_ArtilleryInbound_Calm_03.ogg",
+    "role": "FireSupportNet",
+    "eventKey": "ArtilleryInbound",
+    "stress": "Calm",
+    "subtitleText": "Artillery rounds complete, impact imminent.",
+    "durationSec": 2.895
+  },
+  {
+    "file": "Radio/VO_TankCmdr_SelectReady_Stressed_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Still operational\u2014send orders!",
+    "durationSec": 2.498
+  },
+  {
+    "file": "Radio/VO_TankCmdr_SelectReady_Stressed_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Tank commander here, under fire, go ahead!",
+    "durationSec": 3.153
+  },
+  {
+    "file": "Radio/VO_TankCmdr_SelectReady_Stressed_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Taking hits, give us a tasking!",
+    "durationSec": 2.516
+  },
+  {
+    "file": "Radio/VO_TankCmdr_MoveOrder_Stressed_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Displacing under fire!",
+    "durationSec": 2.161
+  },
+  {
+    "file": "Radio/VO_TankCmdr_MoveOrder_Stressed_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Driver, punch it, get us moving!",
+    "durationSec": 2.025
+  },
+  {
+    "file": "Radio/VO_TankCmdr_MoveOrder_Stressed_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Shifting position, incoming!",
+    "durationSec": 2.62
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ReverseOrder_Stressed_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Stressed",
+    "subtitleText": "Reversing now, pop smoke!",
+    "durationSec": 2.012
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ReverseOrder_Stressed_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Stressed",
+    "subtitleText": "Back it up, keep front hull to the threat!",
+    "durationSec": 2.491
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ReverseOrder_Stressed_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Stressed",
+    "subtitleText": "Pulling back out of line of fire!",
+    "durationSec": 1.833
+  },
+  {
+    "file": "Radio/VO_TankCmdr_AttackTarget_Stressed_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Priority target, fire now!",
+    "durationSec": 2.304
+  },
+  {
+    "file": "Radio/VO_TankCmdr_AttackTarget_Stressed_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Gunner, engage that tank immediately!",
+    "durationSec": 2.203
+  },
+  {
+    "file": "Radio/VO_TankCmdr_AttackTarget_Stressed_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Returning fire, load sabot!",
+    "durationSec": 2.13
+  },
+  {
+    "file": "Radio/VO_TankCmdr_NoPenetration_Stressed_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "No penetration\u2014shot bounced off frontal!",
+    "durationSec": 2.614
+  },
+  {
+    "file": "Radio/VO_TankCmdr_NoPenetration_Stressed_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "Round deflected\u2014need flank angle!",
+    "durationSec": 2.329
+  },
+  {
+    "file": "Radio/VO_TankCmdr_NoPenetration_Stressed_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "Ricochet, armor held, re-engaging!",
+    "durationSec": 2.512
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ModuleDamaged_Stressed_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ModuleDamaged",
+    "stress": "Stressed",
+    "subtitleText": "We're hit\u2014track's blown, immobilized!",
+    "durationSec": 2.834
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ModuleDamaged_Stressed_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ModuleDamaged",
+    "stress": "Stressed",
+    "subtitleText": "Optics damaged\u2014switching backup sight!",
+    "durationSec": 2.782
+  },
+  {
+    "file": "Radio/VO_TankCmdr_ModuleDamaged_Stressed_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "ModuleDamaged",
+    "stress": "Stressed",
+    "subtitleText": "Engine hit, losing power!",
+    "durationSec": 2.596
+  },
+  {
+    "file": "Radio/VO_TankCmdr_BailOut_Stressed_01.ogg",
+    "role": "TankCmdr",
+    "eventKey": "BailOut",
+    "stress": "Stressed",
+    "subtitleText": "Compartment's on fire\u2014bail out, bail out!",
+    "durationSec": 2.913
+  },
+  {
+    "file": "Radio/VO_TankCmdr_BailOut_Stressed_02.ogg",
+    "role": "TankCmdr",
+    "eventKey": "BailOut",
+    "stress": "Stressed",
+    "subtitleText": "Ammo cooking off, abandon vehicle!",
+    "durationSec": 2.346
+  },
+  {
+    "file": "Radio/VO_TankCmdr_BailOut_Stressed_03.ogg",
+    "role": "TankCmdr",
+    "eventKey": "BailOut",
+    "stress": "Stressed",
+    "subtitleText": "Hull breached, everybody out now!",
+    "durationSec": 2.3
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_SelectReady_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Taking fire, send orders!",
+    "durationSec": 1.42
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_SelectReady_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Recon one still up, go ahead!",
+    "durationSec": 1.557
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_SelectReady_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Under fire, ready for tasking!",
+    "durationSec": 1.758
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_MoveOrder_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Displacing now, step on it!",
+    "durationSec": 1.818
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_MoveOrder_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Driver, break contact and move!",
+    "durationSec": 1.85
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_MoveOrder_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Pushing through the kill zone!",
+    "durationSec": 1.763
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ReverseOrder_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Stressed",
+    "subtitleText": "Backing into defilade!",
+    "durationSec": 1.073
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ReverseOrder_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Stressed",
+    "subtitleText": "Reverse hard, we're zeroed!",
+    "durationSec": 1.87
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ReverseOrder_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ReverseOrder",
+    "stress": "Stressed",
+    "subtitleText": "Pulling back under smoke!",
+    "durationSec": 1.083
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_AttackTarget_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Engaging threat, rapid fire!",
+    "durationSec": 1.827
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_AttackTarget_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Autocannon engaging, suppress them!",
+    "durationSec": 2.082
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_AttackTarget_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Firing on hostile position now!",
+    "durationSec": 1.297
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_EmbarkDismount_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "EmbarkDismount",
+    "stress": "Stressed",
+    "subtitleText": "Infantry dismounting under fire\u2014ramp down!",
+    "durationSec": 1.976
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_EmbarkDismount_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "EmbarkDismount",
+    "stress": "Stressed",
+    "subtitleText": "Mount up fast, we have to roll!",
+    "durationSec": 1.191
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_EmbarkDismount_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "EmbarkDismount",
+    "stress": "Stressed",
+    "subtitleText": "Squad out, deploy into cover!",
+    "durationSec": 1.895
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_NoPenetration_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "Rounds bouncing off heavy armor!",
+    "durationSec": 1.597
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_NoPenetration_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "30 mm cannot penetrate\u2014need anti-tank!",
+    "durationSec": 2.289
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_NoPenetration_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "No effect on frontal armor!",
+    "durationSec": 1.058
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ModuleDamaged_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ModuleDamaged",
+    "stress": "Stressed",
+    "subtitleText": "Track hit, we're immobilized!",
+    "durationSec": 1.411
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ModuleDamaged_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ModuleDamaged",
+    "stress": "Stressed",
+    "subtitleText": "Turret drive damaged, optics out!",
+    "durationSec": 1.892
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_ModuleDamaged_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "ModuleDamaged",
+    "stress": "Stressed",
+    "subtitleText": "Taking module damage, engine smoking!",
+    "durationSec": 2.045
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_BailOut_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "BailOut",
+    "stress": "Stressed",
+    "subtitleText": "Vehicle burning\u2014bail out, bail out!",
+    "durationSec": 2.59
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_BailOut_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "BailOut",
+    "stress": "Stressed",
+    "subtitleText": "Critical hit, abandon the IFV!",
+    "durationSec": 1.902
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_BailOut_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "BailOut",
+    "stress": "Stressed",
+    "subtitleText": "Fire in the hull, get out now!",
+    "durationSec": 1.09
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_FpvDroneAlert_Stressed_01.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "FpvDroneAlert",
+    "stress": "Stressed",
+    "subtitleText": "FPV drone overhead\u2014take cover!",
+    "durationSec": 1.781
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_FpvDroneAlert_Stressed_02.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "FpvDroneAlert",
+    "stress": "Stressed",
+    "subtitleText": "Loitering drone inbound, evade!",
+    "durationSec": 1.449
+  },
+  {
+    "file": "Radio/VO_IfvReconCmdr_FpvDroneAlert_Stressed_03.ogg",
+    "role": "IfvReconCmdr",
+    "eventKey": "FpvDroneAlert",
+    "stress": "Stressed",
+    "subtitleText": "Enemy quadcopter diving on us!",
+    "durationSec": 1.42
+  },
+  {
+    "file": "Radio/VO_SquadLead_SelectReady_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Still in the fight, send orders!",
+    "durationSec": 2.384
+  },
+  {
+    "file": "Radio/VO_SquadLead_SelectReady_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Squad lead, pinned down, go ahead!",
+    "durationSec": 2.75
+  },
+  {
+    "file": "Radio/VO_SquadLead_SelectReady_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "SelectReady",
+    "stress": "Stressed",
+    "subtitleText": "Taking heavy fire, awaiting orders!",
+    "durationSec": 1.966
+  },
+  {
+    "file": "Radio/VO_SquadLead_MoveOrder_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Bounding forward under fire!",
+    "durationSec": 2.529
+  },
+  {
+    "file": "Radio/VO_SquadLead_MoveOrder_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Move, move, shift to cover!",
+    "durationSec": 1.95
+  },
+  {
+    "file": "Radio/VO_SquadLead_MoveOrder_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "MoveOrder",
+    "stress": "Stressed",
+    "subtitleText": "Displacing out of the kill zone!",
+    "durationSec": 1.431
+  },
+  {
+    "file": "Radio/VO_SquadLead_AttackTarget_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Returning fire, suppress that ridge!",
+    "durationSec": 1.915
+  },
+  {
+    "file": "Radio/VO_SquadLead_AttackTarget_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Engaging hostile contact, light them up!",
+    "durationSec": 2.382
+  },
+  {
+    "file": "Radio/VO_SquadLead_AttackTarget_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "AttackTarget",
+    "stress": "Stressed",
+    "subtitleText": "Putting heavy fire on target!",
+    "durationSec": 2.089
+  },
+  {
+    "file": "Radio/VO_SquadLead_GarrisonEnter_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "GarrisonEnter",
+    "stress": "Stressed",
+    "subtitleText": "Inside! Clearing firing ports!",
+    "durationSec": 2.477
+  },
+  {
+    "file": "Radio/VO_SquadLead_GarrisonEnter_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "GarrisonEnter",
+    "stress": "Stressed",
+    "subtitleText": "Breaching into the building, get off the street!",
+    "durationSec": 2.433
+  },
+  {
+    "file": "Radio/VO_SquadLead_GarrisonEnter_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "GarrisonEnter",
+    "stress": "Stressed",
+    "subtitleText": "Taking shelter in the structure now!",
+    "durationSec": 1.796
+  },
+  {
+    "file": "Radio/VO_SquadLead_EmbarkDismount_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "EmbarkDismount",
+    "stress": "Stressed",
+    "subtitleText": "Out the back, hit the dirt!",
+    "durationSec": 1.605
+  },
+  {
+    "file": "Radio/VO_SquadLead_EmbarkDismount_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "EmbarkDismount",
+    "stress": "Stressed",
+    "subtitleText": "Load up fast, under fire!",
+    "durationSec": 1.881
+  },
+  {
+    "file": "Radio/VO_SquadLead_EmbarkDismount_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "EmbarkDismount",
+    "stress": "Stressed",
+    "subtitleText": "Dismounting hot, spread out!",
+    "durationSec": 2.271
+  },
+  {
+    "file": "Radio/VO_SquadLead_NoPenetration_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "Small arms ineffective\u2014need anti-tank!",
+    "durationSec": 2.483
+  },
+  {
+    "file": "Radio/VO_SquadLead_NoPenetration_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "Rounds ricocheting off armor!",
+    "durationSec": 1.792
+  },
+  {
+    "file": "Radio/VO_SquadLead_NoPenetration_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "NoPenetration",
+    "stress": "Stressed",
+    "subtitleText": "Cannot penetrate, need heavy support!",
+    "durationSec": 2.273
+  },
+  {
+    "file": "Radio/VO_SquadLead_PinnedCasualty_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "PinnedCasualty",
+    "stress": "Stressed",
+    "subtitleText": "Pinned down! Taking heavy fire\u2014man down!",
+    "durationSec": 2.476
+  },
+  {
+    "file": "Radio/VO_SquadLead_PinnedCasualty_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "PinnedCasualty",
+    "stress": "Stressed",
+    "subtitleText": "Can't move\u2014need smoke or suppression!",
+    "durationSec": 2.148
+  },
+  {
+    "file": "Radio/VO_SquadLead_PinnedCasualty_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "PinnedCasualty",
+    "stress": "Stressed",
+    "subtitleText": "Taking casualties, medic up!",
+    "durationSec": 2.034
+  },
+  {
+    "file": "Radio/VO_SquadLead_FpvDroneAlert_Stressed_01.ogg",
+    "role": "SquadLead",
+    "eventKey": "FpvDroneAlert",
+    "stress": "Stressed",
+    "subtitleText": "FPV drone overhead\u2014take cover!",
+    "durationSec": 2.127
+  },
+  {
+    "file": "Radio/VO_SquadLead_FpvDroneAlert_Stressed_02.ogg",
+    "role": "SquadLead",
+    "eventKey": "FpvDroneAlert",
+    "stress": "Stressed",
+    "subtitleText": "Drone incoming, scatter!",
+    "durationSec": 1.376
+  },
+  {
+    "file": "Radio/VO_SquadLead_FpvDroneAlert_Stressed_03.ogg",
+    "role": "SquadLead",
+    "eventKey": "FpvDroneAlert",
+    "stress": "Stressed",
+    "subtitleText": "Hostile FPV diving, get down!",
+    "durationSec": 2.018
+  }
+]

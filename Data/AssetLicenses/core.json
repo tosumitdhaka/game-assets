@@ -80,6 +80,36 @@
       "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
       "url": "https://github.com/tosumitdhaka/game-assets",
       "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Audio_CombatSfx01/",
+      "source": "CC0-1.0 Public Domain Libraries",
+      "license": "CC0-1.0 (Still North Media & Team Forbidden LLC Warfork CC0)",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Python/SciPy/oggenc DSP layering",
+      "url": "https://github.com/TeamForbiddenLLC/warfork-free-soundpacks",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Audio_CrewVoice01/",
+      "source": "original",
+      "license": "Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Google Gemini TTS (4 voices) + Python/SciPy VHF radio DSP + oggenc",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Audio_MusicStems01/",
+      "source": "original",
+      "license": "Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Google Lyria 3.5 + Python/SciPy bar-loop mastering + oggenc",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
     }
   ]
 }
