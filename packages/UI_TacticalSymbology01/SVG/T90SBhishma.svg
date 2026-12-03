@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="192" viewBox="0 0 512 192">
+<polygon points="68,136 96,104 366,104 398,128 386,144 78,144" fill="#FFFFFF"/>
+<polygon points="160,104 185,68 292,68 322,94 316,104" fill="#FFFFFF"/>
+<rect x="310" y="76" width="168" height="10" rx="2" fill="#FFFFFF"/><rect x="374" y="73" width="32" height="16" rx="3" fill="#FFFFFF"/><rect x="90" y="138" width="262" height="32" rx="16" fill="none" stroke="#FFFFFF" stroke-width="7"/><circle cx="106" cy="154" r="16" fill="#FFFFFF"/><circle cx="152" cy="154" r="16" fill="#FFFFFF"/><circle cx="198" cy="154" r="16" fill="#FFFFFF"/><circle cx="244" cy="154" r="16" fill="#FFFFFF"/><circle cx="290" cy="154" r="16" fill="#FFFFFF"/><circle cx="336" cy="154" r="16" fill="#FFFFFF"/><rect x="210" y="54" width="18" height="14" fill="#FFFFFF"/><rect x="248" y="56" width="14" height="12" fill="#FFFFFF"/>
+</svg>

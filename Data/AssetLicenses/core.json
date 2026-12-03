@@ -1,4 +1,85 @@
 {
   "licenseVersion": 1,
-  "records": []
+  "records": [
+    {
+      "asset": "Assets/Content/Staged/UI_TacticalSymbology01/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Drones_TacticalPack01/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Weapons_InfantryKit01/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Infantry_ForceA_MountainPlains/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Infantry_ForceB_Opfor/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Animations_InfantryCore01/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/VFX_CombatTextures01/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    },
+    {
+      "asset": "Assets/Content/Staged/Map_VS01_FrontierSector/",
+      "source": "original",
+      "license": "CC0-1.0 / Original TTE Commercial Game Asset",
+      "attributionRequired": false,
+      "commercialUseOk": true,
+      "aiToolUsed": "Gemini autonomous agent + Blender 5.2.5 LTS / Python procedural pipeline",
+      "url": "https://github.com/tosumitdhaka/game-assets",
+      "date": "2026-12-03"
+    }
+  ]
 }

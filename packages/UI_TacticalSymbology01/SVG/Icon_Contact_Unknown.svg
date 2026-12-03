@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<path d="M 32 30 Q 64 10 96 30 Q 118 64 96 98 Q 64 118 32 98 Q 10 64 32 30 Z" fill="none" stroke="#FFFFFF" stroke-width="6"/><text x="64" y="80" fill="#FFFFFF" font-family="sans-serif" font-weight="bold" font-size="48" text-anchor="middle">?</text>
+</svg>

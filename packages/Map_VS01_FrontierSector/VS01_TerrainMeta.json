@@ -1,0 +1,65 @@
+{
+  "packageKey": "Map_VS01_FrontierSector",
+  "widthMeters": 2000.0,
+  "lengthMeters": 2000.0,
+  "sampleResolution": 2049,
+  "bitDepth": 16,
+  "endianness": "little",
+  "minElevationMeters": 0.0,
+  "maxElevationMeters": 140.0,
+  "actualMinElevationMeters": 6.179,
+  "actualMaxElevationMeters": 98.558,
+  "originCorner": {
+    "row0": "South (Z=0)",
+    "col0": "West (X=0)"
+  },
+  "tacticalZones": {
+    "southernApproachPlains": {
+      "zRangeMeters": [
+        0,
+        450
+      ]
+    },
+    "centralCanalObstacle": {
+      "zRangeMeters": [
+        750,
+        950
+      ],
+      "bridgeSiteX": 1050.0,
+      "fordSiteX": 520.0
+    },
+    "fortifiedVillageCrossroads": {
+      "xRangeMeters": [
+        850,
+        1300
+      ],
+      "zRangeMeters": [
+        1050,
+        1400
+      ],
+      "maxPadSlopeDeg": 0.0
+    },
+    "northernOverwatchEscarpment": {
+      "zRangeMeters": [
+        1450,
+        2000
+      ],
+      "switchbackP95SlopeDeg": 2.66,
+      "maxCliffSlopeDeg": 71.93
+    }
+  },
+  "splatChannels": {
+    "VS01_Splat0.png": {
+      "R": "TL_Frontier_ScrubGrass",
+      "G": "TL_Frontier_DirtTrack",
+      "B": "TL_Frontier_AsphaltWeathered",
+      "A": "TL_Frontier_RockyScree"
+    },
+    "VS01_Splat1.png": {
+      "R": "TL_Frontier_RiverbedSandMud",
+      "G": "unused",
+      "B": "unused",
+      "A": "unused"
+    }
+  }
+}
