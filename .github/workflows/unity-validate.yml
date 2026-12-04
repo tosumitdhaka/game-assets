@@ -2,6 +2,15 @@ name: TTE Unity Asset Validation
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'Self-hosted runner target'
+        required: true
+        default: 'windows'
+        type: choice
+        options:
+          - windows
+          - gcloud
   push:
     branches: [main]
     paths:
@@ -12,7 +21,82 @@ on:
       - '.github/workflows/unity-validate.yml'
 
 jobs:
-  validate-assets:
+  validate-assets-windows:
+    if: github.event_name != 'workflow_dispatch' || inputs.runner == 'windows'
+    runs-on: [self-hosted, windows]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Run asset licence lint
+        shell: pwsh
+        run: |
+          if (Get-Command python -ErrorAction SilentlyContinue) {
+            python ci/asset_licence_lint.py
+          } elseif (Get-Command python3 -ErrorAction SilentlyContinue) {
+            python3 ci/asset_licence_lint.py
+          } else {
+            py -3 ci/asset_licence_lint.py
+          }
+
+      - name: Locate Unity Editor 6000.6
+        id: find-unity
+        shell: pwsh
+        run: |
+          $candidates = @()
+          if ($env:UNITY_PATH) { $candidates += $env:UNITY_PATH }
+          if ($env:UNITY_EDITOR) { $candidates += $env:UNITY_EDITOR }
+          $candidates += Get-ChildItem -Path "C:\Program Files\Unity\Hub\Editor\6000.6.*\Editor\Unity.exe" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
+          $candidates += Get-ChildItem -Path "D:\Unity\Hub\Editor\6000.6.*\Editor\Unity.exe" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
+          $candidates += Get-ChildItem -Path "E:\Unity\Hub\Editor\6000.6.*\Editor\Unity.exe" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
+          $candidates += Get-ChildItem -Path "C:\Program Files\Unity\Hub\Editor\*\Editor\Unity.exe" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
+          $unityBin = $candidates | Where-Object { $_ -and (Test-Path $_) } | Select-Object -First 1
+          if (-not $unityBin) {
+            Write-Error "Could not locate Unity.exe on Windows runner."
+            exit 1
+          }
+          "unity_bin=$unityBin" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+          Write-Host "Found Unity at: $unityBin"
+
+      - name: Stage packages into unity-validator
+        shell: pwsh
+        run: |
+          $staged = "unity-validator\Assets\Content\Staged"
+          if (Test-Path $staged) { Remove-Item -Recurse -Force $staged }
+          New-Item -ItemType Directory -Force -Path $staged | Out-Null
+          if (Test-Path "packages") {
+            Copy-Item -Recurse -Force "packages\*" $staged
+          }
+
+      - name: Run Unity headless validation
+        shell: pwsh
+        run: |
+          $unityBin = "${{ steps.find-unity.outputs.unity_bin }}"
+          $proj = Join-Path (Get-Location) "unity-validator"
+          $log = Join-Path (Get-Location) "unity_validate.log"
+          & $unityBin -batchmode -nographics -quit -projectPath $proj -executeMethod TteAssetValidator.RunAll -logFile $log
+          $code = $LASTEXITCODE
+          if (Test-Path "unity_validation_report.json") {
+            Get-Content "unity_validation_report.json"
+          } else {
+            Write-Host "No unity_validation_report.json written; tailing log:"
+            if (Test-Path $log) { Get-Content $log -Tail 80 }
+          }
+          exit $code
+
+      - name: Upload validation artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unity-validation-report-windows
+          path: |
+            unity_validation_report.json
+            unity_validate.log
+
+  validate-assets-gcloud:
+    if: github.event_name == 'workflow_dispatch' && inputs.runner == 'gcloud'
     runs-on: [self-hosted, linux, gcloud]
     steps:
       - name: Checkout repository
@@ -41,32 +125,25 @@ jobs:
             exit 1
           fi
           echo "unity_bin=$UNITY_BIN" >> "$GITHUB_OUTPUT"
-          echo "Found Unity at: $UNITY_BIN"
 
       - name: Stage packages into unity-validator
         run: |
           rm -rf unity-validator/Assets/Content/Staged
           mkdir -p unity-validator/Assets/Content/Staged
-          if [ -d packages ] && [ "$(ls -A packages)" ]; then
-            cp -r packages/* unity-validator/Assets/Content/Staged/
-          fi
+          cp -r packages/* unity-validator/Assets/Content/Staged/
 
       - name: Run Unity headless validation
         run: |
           UNITY_BIN="${{ steps.find-unity.outputs.unity_bin }}"
           CMD=("$UNITY_BIN" -batchmode -nographics -quit -projectPath "$(pwd)/unity-validator" -executeMethod TteAssetValidator.RunAll -logFile "$(pwd)/unity_validate.log")
-          if command -v xvfb-run >/dev/null 2>&1; then
-            xvfb-run -a "${CMD[@]}"
-          else
-            "${CMD[@]}"
-          fi
+          if command -v xvfb-run >/dev/null 2>&1; then xvfb-run -a "${CMD[@]}"; else "${CMD[@]}"; fi
           cat unity_validation_report.json || true
 
       - name: Upload validation artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: unity-validation-report
+          name: unity-validation-report-gcloud
           path: |
             unity_validation_report.json
             unity_validate.log
