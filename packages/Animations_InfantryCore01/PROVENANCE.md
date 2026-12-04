@@ -5,28 +5,28 @@
 - **license:** CC0-1.0 / Original TTE Commercial Game Asset
 - **attributionRequired:** false
 - **commercialUseOk:** true
-- **aiToolUsed:** Gemini autonomous agent + Blender 5.2.5 LTS Python (Blender Armature keyframe export)
-- **date:** 2026-12-03
+- **aiToolUsed:** Gemini autonomous agent + Blender 5.2.5 LTS Python (Armature keyframe export)
+- **date:** 2026-12-04
 
 ## SHA-256 Checksums
 | File | SHA-256 |
 | :--- | :--- |
-| `Clips/Anim_Inf_Aim_Crouch_Launcher.fbx` | `232d0ee5e740cd040d236651fba2ff72c6c40e440a841569c531ea5efa212d4b` |
-| `Clips/Anim_Inf_Aim_Crouch_Rifle.fbx` | `28e610d001c13bb65ee327f75225042a11acdeeb5173f60c8729b7b7cf6374c0` |
-| `Clips/Anim_Inf_Aim_Prone_Rifle.fbx` | `61976cfdf8f465e7c18bd1f6fd45f2b9c1348d1bc0ca16720a20d7a1e1cceb95` |
-| `Clips/Anim_Inf_Aim_Stand_Rifle.fbx` | `09b665d325b447fe094401ccbf038bd4f3d6557664297500c8bf7c97ccda9102` |
-| `Clips/Anim_Inf_Casualty_Collapse_A.fbx` | `7e71444fa7deba1920eab18bd88d0db68d4a3b1302729924475f141228aa229f` |
-| `Clips/Anim_Inf_Casualty_Collapse_B.fbx` | `1eed56c28616682f546f3cd7a16315140140fc25a90f3ce4a59fd97c1db84c31` |
-| `Clips/Anim_Inf_Fire_Recoil_Additive.fbx` | `ef6fc54774c5861a424aaa333f4151354e5c3c498180e2915e581c942006f4de` |
-| `Clips/Anim_Inf_Idle_Crouch_Rifle.fbx` | `6c13e7c463c9eb6a6e0007524843ac2643c07808ceeb595cc562f2814488b258` |
-| `Clips/Anim_Inf_Idle_Prone_Rifle.fbx` | `db05cd5072273601dbbeaf255f6807918c0d87229db932af19e1be1fbe972010` |
-| `Clips/Anim_Inf_Idle_Stand_Rifle.fbx` | `db75ead8f5832a1fb8476177a5b41f922880d2a19420c88fb7b38af01e0087bf` |
-| `Clips/Anim_Inf_Move_Crawl_Prone.fbx` | `7f4d2cbead342b8bca6e784f3e826c3bdd29344852984cb258d52cdfb073e9c2` |
-| `Clips/Anim_Inf_Move_CrouchWalk_Rifle.fbx` | `0657700550b93cefef2278aadead6ae749d422da2913f863fae9ce1e2ba5ca58` |
-| `Clips/Anim_Inf_Move_Jog_Rifle.fbx` | `38a8aa0881f0a1b153a327900f766fee609b8a3550652cb8afe90fcb5d64732c` |
-| `Clips/Anim_Inf_Move_Sprint_Rifle.fbx` | `d4e14cf00d6249498c896733a009e82a3749cc55a9034d8c986438681c88f27e` |
-| `Clips/Anim_Inf_Reload_Crouch_Rifle.fbx` | `1b2ec4cdad71ddc6c3bcc5bab20747afbfff9f646cd1a2ba345fa37ad216ff7e` |
-| `Clips/Anim_Inf_Reload_Launcher.fbx` | `0290c1ecd33244597c7dd9d1d46327a2ecc7c90d204eaf927cb8c474b58ab1da` |
-| `Clips/Anim_Inf_Throw_Grenade.fbx` | `45816cfd5bdf718d6c6bd7c31092149f706ad336a2f90b684632b3cf0fcb2945` |
-| `Clips/Anim_Inf_Wounded_GroundLoop.fbx` | `7353b841a97d41607beeb4427f3c275a1b0a00ba713c5a8e6f417dbd9acad387` |
+| `Clips/Anim_Inf_Aim_Crouch_Launcher.fbx` | `c54105ac63d08699db2522754703176b5e3f113ec297a20d36234b9efc7e3c07` |
+| `Clips/Anim_Inf_Aim_Crouch_Rifle.fbx` | `dc6c3b09edaaffb781822ff361a3aef197edcc670e6ab506dfd19e40b5a98da4` |
+| `Clips/Anim_Inf_Aim_Prone_Rifle.fbx` | `5101483e3ae5455763c20a9f7eff9c1f1850c8c622523cad4bc1cc98d0c4f245` |
+| `Clips/Anim_Inf_Aim_Stand_Rifle.fbx` | `1a4720a7ee5cdea4ae0f9e11b0ca382d9049ff602fe0fe65ad149447b47416c1` |
+| `Clips/Anim_Inf_Casualty_Collapse_A.fbx` | `4245eb7a02216de528f5a2c65e1e90f43539f4bb112ef5279a0e17d399147a46` |
+| `Clips/Anim_Inf_Casualty_Collapse_B.fbx` | `7aa523cb05df21fb952edc308f675970e8eacd6005361c8f26e16e0de4c31351` |
+| `Clips/Anim_Inf_Fire_Recoil_Additive.fbx` | `0470bec07a1412124d91327621d9c425c1047392b60535b331d19df29cf019e7` |
+| `Clips/Anim_Inf_Idle_Crouch_Rifle.fbx` | `d2033c9853b2a6f4d5c9c8d82a87e658b855c73b6ecc0bcd57ac03fbe4209296` |
+| `Clips/Anim_Inf_Idle_Prone_Rifle.fbx` | `97c03c869a3da951c14ba05da38eabdfa174921ba7cb265083cafdfcf39e2db9` |
+| `Clips/Anim_Inf_Idle_Stand_Rifle.fbx` | `4cfb90d78dbff8782dbcdca051f4b0ecf744f707165978bdc018859c2c69c65a` |
+| `Clips/Anim_Inf_Move_Crawl_Prone.fbx` | `57a0b0d4c8db3b1290473f1feb8e765ba9e97b94e303c0a1b997e26b8692e58b` |
+| `Clips/Anim_Inf_Move_CrouchWalk_Rifle.fbx` | `905c8a8ff50c247b97459a5f2b704231921a98c47440092dda0f309f9caa3463` |
+| `Clips/Anim_Inf_Move_Jog_Rifle.fbx` | `fef8224f622e3f937992b38d04f2806f0f7cc5eb1f05b1fdd9bde323eb9725de` |
+| `Clips/Anim_Inf_Move_Sprint_Rifle.fbx` | `f6b568c9baa6ac494a7275310b3a0713ff8be5eb80a593dc4f4e3ec8ab22c632` |
+| `Clips/Anim_Inf_Reload_Crouch_Rifle.fbx` | `21f9708a7d7eecb38aa273c922e4bcf1ad0119826b7a1b360cffb5163294d18c` |
+| `Clips/Anim_Inf_Reload_Launcher.fbx` | `82d5d2a587329f8cf76910fff558bbb81a4b17402a74b72b5066a6056d4febe2` |
+| `Clips/Anim_Inf_Throw_Grenade.fbx` | `b16153f9cb0fa61cbbd1ed041225250e38845ebdbc331be070cf125fe4ac60dc` |
+| `Clips/Anim_Inf_Wounded_GroundLoop.fbx` | `f697542ed4caa7e73aabae0f003b7a139666ee33625dc4bad2f1b58081f0df5b` |
 | `DELIVERY.md` | `b2d57e5f56312424e4fe7317cf7407571febaf8cff172393b281b10e6cc21547` |
