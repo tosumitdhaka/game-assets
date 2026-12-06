@@ -2,7 +2,7 @@
   "licenseVersion": 1,
   "records": [
     {
-      "asset": "Assets/Content/Staged/UI_TacticalSymbology01/",
+      "asset": "packages/UI_TacticalSymbology01/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -12,7 +12,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Drones_TacticalPack01/",
+      "asset": "packages/Drones_TacticalPack01/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -22,7 +22,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Weapons_InfantryKit01/",
+      "asset": "packages/Weapons_InfantryKit01/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -32,7 +32,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Infantry_ForceA_MountainPlains/",
+      "asset": "packages/Infantry_ForceA_MountainPlains/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -42,7 +42,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Infantry_ForceB_Opfor/",
+      "asset": "packages/Infantry_ForceB_Opfor/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -52,7 +52,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Animations_InfantryCore01/",
+      "asset": "packages/Animations_InfantryCore01/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -62,7 +62,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/VFX_CombatTextures01/",
+      "asset": "packages/VFX_CombatTextures01/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -72,7 +72,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Map_VS01_FrontierSector/",
+      "asset": "packages/Map_VS01_FrontierSector/",
       "source": "original",
       "license": "CC0-1.0 / Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -82,7 +82,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Audio_CombatSfx01/",
+      "asset": "packages/Audio_CombatSfx01/",
       "source": "CC0-1.0 Public Domain Libraries",
       "license": "CC0-1.0 (Still North Media & Team Forbidden LLC Warfork CC0)",
       "attributionRequired": false,
@@ -92,7 +92,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Audio_CrewVoice01/",
+      "asset": "packages/Audio_CrewVoice01/",
       "source": "original",
       "license": "Original TTE Commercial Game Asset",
       "attributionRequired": false,
@@ -102,7 +102,7 @@
       "date": "2026-12-03"
     },
     {
-      "asset": "Assets/Content/Staged/Audio_MusicStems01/",
+      "asset": "packages/Audio_MusicStems01/",
       "source": "original",
       "license": "Original TTE Commercial Game Asset",
       "attributionRequired": false,

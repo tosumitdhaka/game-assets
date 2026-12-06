@@ -1,41 +1,52 @@
 #!/usr/bin/env python3
-"""Asset licence register lint and attribution-list generator (B11 Part 2).
+"""Asset licence register lint, PROVENANCE.md SHA-256 verifier, and attribution-list generator.
 
-Fails (exit 1) when a git-tracked art, audio, animation, video or font file under Assets/
-has no entry in the register Data/AssetLicenses/*.json. Stale entries (matching no tracked
-file) are warnings only. Stdlib only. Scope per the architect ruling of 2026-11-17 recorded
-in docs/implementation/plan_v2/briefs_2026-11-10/B11_art_sourcing_and_licence_register.md.
+Fails (exit 1) when:
+  - A git-tracked art, audio, heightmap, vector, animation, video, or font file under
+    packages/ has no entry in the register Data/AssetLicenses/*.json.
+  - Any package under packages/ is missing PROVENANCE.md, has tracked files absent from
+    PROVENANCE.md, has stale PROVENANCE.md rows, or has SHA-256 checksum mismatches
+    (supports both hydrated files and Git LFS pointer files).
+
+Stale register entries (matching no tracked file) are warnings only. Stdlib only.
 
 Usage:
-  python ci/asset_licence_lint.py                      lint the git-tracked tree
-  python ci/asset_licence_lint.py --credits-md OUT.md  also write the attribution list
-  python ci/asset_licence_lint.py --credits-json OUT.json
-  python ci/asset_licence_lint.py --credits-all ...    list every record, not only those
-                                                       that require attribution
-Exit codes: 0 clean, 1 unregistered asset(s), 2 malformed register or git failure.
+  python3 ci/asset_licence_lint.py                      lint the git-tracked tree
+  python3 ci/asset_licence_lint.py --credits-md OUT.md  also write the attribution list
+  python3 ci/asset_licence_lint.py --credits-json OUT.json
+  python3 ci/asset_licence_lint.py --credits-all ...    list every record, not only those
+                                                        that require attribution
+Exit codes: 0 clean, 1 unregistered asset(s) or provenance failure(s), 2 malformed register or git failure.
 """
 import argparse
 import datetime
+import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 
 CHECKED_EXTENSIONS = frozenset(
     ".fbx .obj .blend .glb .gltf "  # models
-    ".png .jpg .jpeg .tga .psd .exr .tif .tiff .hdr "  # textures
+    ".png .jpg .jpeg .tga .psd .exr .tif .tiff .hdr .svg "  # textures & vector UI
+    ".raw "  # heightmaps
     ".wav .ogg .mp3 .aiff .flac "  # audio
     ".anim .controller "  # animation
     ".mp4 .webm "  # video
     ".ttf .otf".split()  # fonts
 )
-ASSETS_ROOT = "Assets/"
-EXCLUDED_PREFIXES = ("Assets/Tests/",)
+PACKAGES_ROOT = "packages/"
+EXCLUDED_PREFIXES = ("packages/Tests/",)
 EXCLUDED_FOLDER_SEGMENT = "/Editor/"
 REGISTER_DIR = "Data/AssetLicenses"
 LICENCE_VERSION = 1
 REQUIRED_STRING_FIELDS = ("asset", "source", "license", "aiToolUsed", "date")
 REQUIRED_BOOL_FIELDS = ("attributionRequired", "commercialUseOk")
+
+LFS_POINTER_HEADER = b"version https://git-lfs.github.com/spec/v1\n"
+LFS_OID_RE = re.compile(r"^oid sha256:([0-9a-f]{64})$", re.MULTILINE)
+PROVENANCE_ROW_RE = re.compile(r"^\|\s*`([^`]+)`\s*\|\s*`([0-9a-fA-F]{64})`\s*\|")
 
 
 class RegisterError(Exception):
@@ -43,8 +54,8 @@ class RegisterError(Exception):
 
 
 def is_checked_asset(path):
-    """True when a tracked path is a shipped art/audio/font/animation/video asset."""
-    if not path.startswith(ASSETS_ROOT):
+    """True when a tracked path is a shipped art/audio/heightmap/font/animation/video asset."""
+    if not path.startswith(PACKAGES_ROOT):
         return False
     if path.startswith(EXCLUDED_PREFIXES) or EXCLUDED_FOLDER_SEGMENT in path:
         return False
@@ -75,8 +86,8 @@ def validate_record(record, where):
     asset = record["asset"]
     if "\\" in asset or asset.startswith("/") or ".." in asset.split("/"):
         raise RegisterError("%s: asset '%s' must be a repo-relative path with '/' separators" % (where, asset))
-    if not asset.startswith(ASSETS_ROOT):
-        raise RegisterError("%s: asset '%s' must start with 'Assets/'" % (where, asset))
+    if not asset.startswith(PACKAGES_ROOT):
+        raise RegisterError("%s: asset '%s' must start with '%s'" % (where, asset, PACKAGES_ROOT))
     try:
         datetime.date.fromisoformat(record["date"])
     except ValueError:
@@ -137,6 +148,97 @@ def lint(tracked_files, records):
         if not r["commercialUseOk"]:
             warnings.append("entry '%s' in %s has commercialUseOk=false" % (asset, r["_file"]))
     return checked, unregistered, warnings
+
+
+def file_sha256(abs_path):
+    """Compute SHA-256 of a file, transparently reading the OID hash from Git LFS pointer files."""
+    with open(abs_path, "rb") as handle:
+        head = handle.read(256)
+        if head.startswith(LFS_POINTER_HEADER):
+            text = (head + handle.read()).decode("utf-8", errors="replace")
+            match = LFS_OID_RE.search(text)
+            if match:
+                return match.group(1).lower()
+        handle.seek(0)
+        digest = hashlib.sha256()
+        for chunk in iter(lambda: handle.read(65536), b""):
+            digest.update(chunk)
+        return digest.hexdigest().lower()
+
+
+def parse_provenance_checksums(prov_abs_path):
+    """Parse markdown table rows `| `rel/path` | `<sha256>` |` from PROVENANCE.md."""
+    entries = {}
+    duplicates = []
+    with open(prov_abs_path, "r", encoding="utf-8") as handle:
+        for line in handle:
+            match = PROVENANCE_ROW_RE.match(line.strip())
+            if not match:
+                continue
+            rel_path, sha = match.group(1), match.group(2).lower()
+            if rel_path in entries:
+                duplicates.append(rel_path)
+            entries[rel_path] = sha
+    return entries, duplicates
+
+
+def verify_provenance(repo_root, tracked_files):
+    """Verify PROVENANCE.md exists and SHA-256 hashes match for every package under packages/.
+
+    Returns (packages_checked, hashes_verified, errors).
+    """
+    packages = sorted({
+        p.split("/")[1]
+        for p in tracked_files
+        if p.startswith(PACKAGES_ROOT) and len(p.split("/")) >= 3
+    })
+    errors = []
+    hashes_verified = 0
+
+    for pkg in packages:
+        pkg_prefix = "%s%s/" % (PACKAGES_ROOT, pkg)
+        prov_rel = pkg_prefix + "PROVENANCE.md"
+        prov_abs = os.path.join(repo_root, prov_rel)
+
+        if prov_rel not in tracked_files or not os.path.isfile(prov_abs):
+            errors.append("missing PROVENANCE.md for package '%s' (%s)" % (pkg, prov_rel))
+            continue
+
+        entries, duplicates = parse_provenance_checksums(prov_abs)
+        for dup in duplicates:
+            errors.append("%s: duplicate SHA-256 row for '%s'" % (prov_rel, dup))
+        if not entries:
+            errors.append("%s: no SHA-256 checksum rows found" % prov_rel)
+            continue
+
+        pkg_tracked_rels = sorted(
+            p[len(pkg_prefix):]
+            for p in tracked_files
+            if p.startswith(pkg_prefix) and p != prov_rel
+        )
+
+        for rel in pkg_tracked_rels:
+            if rel not in entries:
+                errors.append("%s: missing SHA-256 entry for tracked file '%s'" % (prov_rel, rel))
+
+        for rel, expected_sha in sorted(entries.items()):
+            if rel not in pkg_tracked_rels:
+                errors.append("%s: stale SHA-256 entry '%s' matches no tracked file" % (prov_rel, rel))
+                continue
+            full_path = os.path.join(repo_root, pkg_prefix + rel)
+            if not os.path.isfile(full_path):
+                errors.append("%s: tracked file missing on disk '%s'" % (prov_rel, pkg_prefix + rel))
+                continue
+            actual_sha = file_sha256(full_path)
+            if actual_sha != expected_sha:
+                errors.append(
+                    "%s: SHA-256 mismatch for '%s' (expected %s, got %s)"
+                    % (prov_rel, rel, expected_sha, actual_sha)
+                )
+            else:
+                hashes_verified += 1
+
+    return packages, hashes_verified, errors
 
 
 def git_tracked_files(repo_root):
@@ -202,6 +304,7 @@ def main(argv=None):
         return 2
 
     checked, unregistered, warnings = lint(tracked, records)
+    packages, hashes_verified, provenance_errors = verify_provenance(root, tracked)
 
     if args.credits_md:
         with open(args.credits_md, "w", encoding="utf-8", newline="\n") as handle:
@@ -216,9 +319,24 @@ def main(argv=None):
     for p in unregistered:
         print("UNREGISTERED: " + p)
         _annotate("error", "unregistered asset (add a record under %s): %s" % (REGISTER_DIR, p))
-    print("asset licence lint: %d checked asset file(s), %d unregistered, %d warning(s), %d register record(s)"
-          % (len(checked), len(unregistered), len(warnings), len(records)))
-    return 1 if unregistered else 0
+    for err in provenance_errors:
+        print("PROVENANCE ERROR: " + err)
+        _annotate("error", err)
+
+    print(
+        "asset licence lint: %d package(s), %d checked asset file(s), %d provenance hash(es) verified, "
+        "%d unregistered, %d provenance error(s), %d warning(s), %d register record(s)"
+        % (
+            len(packages),
+            len(checked),
+            hashes_verified,
+            len(unregistered),
+            len(provenance_errors),
+            len(warnings),
+            len(records),
+        )
+    )
+    return 1 if (unregistered or provenance_errors) else 0
 
 
 if __name__ == "__main__":
